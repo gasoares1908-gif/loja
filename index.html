@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel administrativo</title>
+  <link rel="stylesheet" href="logs.css">
+</head>
+<body>
+
+<header>
+  <h2>Painel administrativo</h2>
+  <span>REGISTROS</span>
+</header>
+
+<main>
+  <h1>Visão geral</h1>
+
+  <section class="stats">
+    <div class="stat">
+      <span>Transações</span>
+      <strong id="total">0</strong>
+    </div>
+
+    <div class="stat">
+      <span>Concluídas</span>
+      <strong id="approved">0</strong>
+    </div>
+
+    <div class="stat">
+      <span>Valor demonstrativo</span>
+      <strong id="amount">R$ 0,00</strong>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="heading">
+      <h2>Histórico de operações</h2>
+      <button id="refresh">Atualizar</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>ID</th>
+            <th>Pagamento</th>
+            <th>Valor</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="logs"></tbody>
+      </table>
+    </div>
+
+    <p id="empty">Nenhuma operação registrada.</p>
+
+    <button class="clear" id="clear">
+      Limpar histórico
+    </button>
+  </section>
+</main>
+
+<script src="logs.js"></script>
+</body>
+</html>
